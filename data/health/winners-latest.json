@@ -1,89 +1,75 @@
 {
-  "runId": "2026-11-30T15-35-13-380Z",
-  "startedAt": "2026-11-30T15:35:13.380Z",
-  "finishedAt": "2026-11-30T15:50:01.670Z",
+  "runId": "2026-12-07T15-30-50-032Z",
+  "startedAt": "2026-12-07T15:30:50.032Z",
+  "finishedAt": "2026-12-07T15:40:30.142Z",
   "windowDays": 60,
-  "candidates": 225,
-  "checked": 220,
-  "newlyPublished": 12,
-  "stillNotPublished": 208,
-  "couldNotCheck": 5,
+  "candidates": 198,
+  "checked": 192,
+  "newlyPublished": 9,
+  "stillNotPublished": 183,
+  "couldNotCheck": 6,
   "errors": [
     "child-safety-in-ai-2026: devpost: HTTP 410 for https://child-safety-in-ai.devpost.com/project-gallery",
     "hackthefashion-global-26-2026: devpost: HTTP 410 for https://hackthefashion-global26.devpost.com/project-gallery",
     "redshifted-cortex-ai-built-by-high-schoolers-2026: devpost: HTTP 410 for https://redshifted-cortex.devpost.com/project-gallery",
+    "renderjuice-blender-animation-and-programmatic-rendering-contest-2026: devpost: HTTP 410 for https://programmatic-rendering-contest.devpost.com/project-gallery",
     "scale-forge-ai-hackathon-2026: devpost: HTTP 410 for https://scale-forge-ai-hackathon.devpost.com/project-gallery",
     "since-ai-2026: devpost: HTTP 410 for https://sinceai2026.devpost.com/project-gallery"
   ],
-  "errorCount": 5,
+  "errorCount": 6,
   "totals": {
-    "published": 90,
-    "notPublished": 325
+    "published": 99,
+    "notPublished": 320
   },
   "published": [
     {
-      "slug": "dakar-bitcoin-hack-by-btrust-2026",
+      "slug": "ai-x-fintech-hackathon-money-talks-2-2026",
+      "source": "devpost",
+      "winners": 1
+    },
+    {
+      "slug": "biohacks-2026",
+      "source": "devpost",
+      "winners": 16
+    },
+    {
+      "slug": "build-ship-shape-amazon-developer-hackathon-2026",
+      "source": "devpost",
+      "winners": 12
+    },
+    {
+      "slug": "ethnohack-2026",
+      "source": "devpost",
+      "winners": 10
+    },
+    {
+      "slug": "global-ai-builder-s-challenge-2026",
+      "source": "devpost",
+      "winners": 38
+    },
+    {
+      "slug": "obscura-satellite-ai-research-challenge-2026",
       "source": "devpost",
       "winners": 3
     },
     {
-      "slug": "dublin-hacx-2026",
-      "source": "devpost",
-      "winners": 14
-    },
-    {
-      "slug": "graphiques-innovation-challenge-2026",
-      "source": "devpost",
-      "winners": 30
-    },
-    {
-      "slug": "hack-western-13-2026",
-      "source": "devpost",
-      "winners": 34
-    },
-    {
-      "slug": "htcj-proof-aviation-futures-challenge-2026",
-      "source": "devpost",
-      "winners": 4
-    },
-    {
-      "slug": "icehacks-2026",
+      "slug": "norcal-hacks-27-2026",
       "source": "devpost",
       "winners": 9
     },
     {
-      "slug": "lovhack-season-3-2026",
+      "slug": "stemergent-hacks-2026",
       "source": "devpost",
-      "winners": 6
+      "winners": 16
     },
     {
-      "slug": "next-byte-hacks-v5-2026",
+      "slug": "the-atomiq-hackathon-qiskit-fall-fest-2026-at-iem",
       "source": "devpost",
-      "winners": 3
-    },
-    {
-      "slug": "dsh-hacks-v2-100k-in-prizes-2026",
-      "source": "devpost",
-      "winners": 103
-    },
-    {
-      "slug": "teens-hack-houston-hackathon-2026",
-      "source": "devpost",
-      "winners": 7
-    },
-    {
-      "slug": "youcam-api-skin-ai-and-ecommerce-vto-hackathon-2026",
-      "source": "devpost",
-      "winners": 5
-    },
-    {
-      "slug": "mathematics-for-systems-security-2026",
-      "source": "devpost",
-      "winners": 73
+      "winners": 13
     }
   ],
   "http": {
-    "requests": 700,
+    "requests": 476,
     "cacheHits": 0,
     "robotsBlocked": 0,
     "usedCache": false

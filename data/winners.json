@@ -1,7 +1,7 @@
 {
  "schema": "hackathon.so winners v1 (see docs/RECORD_FORMAT.md)",
- "updatedAt": "2026-11-30T15:35:13.380Z",
- "count": 415,
+ "updatedAt": "2026-12-07T15:30:50.032Z",
+ "count": 419,
  "events": {
   "2026-ai-for-good-hackathon": {
    "winnersStatus": "published",
@@ -109,7 +109,7 @@
    ],
    "endDate": "2026-11-01T03:45:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "305-hackfiesta-miami-edition-august-2026-305hackathons-vercel-app": {
    "winnersStatus": "not published",
@@ -155,6 +155,16 @@
    "firstFoundAt": "2026-11-02T12:31:03.112Z",
    "checkedAt": "2026-11-02T12:31:03.112Z"
   },
+  "305-veterans-hackathon-edition-november-2026-305hackathons-vercel-app": {
+   "winnersStatus": "not published",
+   "winners": [],
+   "checked": [
+    "devpost"
+   ],
+   "endDate": "2026-12-01T04:45:00.000Z",
+   "firstCheckedAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
+  },
   "3rd-web-hack-2026": {
    "winnersStatus": "not published",
    "winners": [],
@@ -173,7 +183,7 @@
    ],
    "endDate": "2026-11-20T22:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "acm-marketsphere-2026": {
    "winnersStatus": "not published",
@@ -193,7 +203,7 @@
    ],
    "endDate": "2026-10-25T22:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "agentic-day-online-hackathon-powered-by-mel-2026": {
    "winnersStatus": "not published",
@@ -213,7 +223,7 @@
    ],
    "endDate": "2026-10-18T00:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "agentic-hackathon-2026": {
    "winnersStatus": "not published",
@@ -223,7 +233,7 @@
    ],
    "endDate": "2026-11-10T17:45:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "agentverse-2026": {
    "winnersStatus": "not published",
@@ -233,7 +243,7 @@
    ],
    "endDate": "2026-11-08T13:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-4-infra-challenge-advanced-track-2026": {
    "winnersStatus": "not published",
@@ -263,7 +273,7 @@
    ],
    "endDate": "2026-10-16T21:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-build-india-2026": {
    "winnersStatus": "not published",
@@ -273,7 +283,7 @@
    ],
    "endDate": "2026-10-31T09:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-builder-competition-hackachusetts-2026": {
    "winnersStatus": "not published",
@@ -283,7 +293,7 @@
    ],
    "endDate": "2026-10-25T00:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-hackathon-kenya-2026": {
    "winnersStatus": "not published",
@@ -293,7 +303,7 @@
    ],
    "endDate": "2026-10-17T12:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-hackathon-sri-lanka-2026": {
    "winnersStatus": "not published",
@@ -303,7 +313,7 @@
    ],
    "endDate": "2026-10-17T12:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-in-healthcare-hackathon-2026": {
    "winnersStatus": "published",
@@ -341,17 +351,23 @@
    ],
    "endDate": "2026-10-18T17:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-x-fintech-hackathon-money-talks-2-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "Winner",
+     "project": "MoneyFinder",
+     "projectUrl": "https://devpost.com/software/moneyfinder-c51pms",
+     "team": "Bubblegum Horror, Jeremiah Richard, Kenan Weaver"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://money-talks-2-nyc.devpost.com/project-gallery",
    "endDate": "2026-10-17T20:15:00.000Z",
-   "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ai-yes-international-youth-ai-competition-2026": {
    "winnersStatus": "not published",
@@ -391,7 +407,7 @@
    ],
    "endDate": "2026-11-01T07:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "arkiv-global-tour-stop-2026": {
    "winnersStatus": "not published",
@@ -401,7 +417,7 @@
    ],
    "endDate": "2026-10-20T09:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "arm-executorch-edge-ai-challenge-2026": {
    "winnersStatus": "not published",
@@ -411,7 +427,7 @@
    ],
    "endDate": "2026-10-19T00:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ascendance-foundry-s-hackathon-2026": {
    "winnersStatus": "published",
@@ -443,7 +459,7 @@
    ],
    "endDate": "2026-11-06T14:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "aws-communication-developer-services-cds-agentic-ai-partner-hackathon-2026": {
    "winnersStatus": "published",
@@ -541,7 +557,7 @@
    ],
    "endDate": "2026-11-03T03:30:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "bharat-innovation-challenge-2-0-2026": {
    "winnersStatus": "not published",
@@ -551,7 +567,7 @@
    ],
    "endDate": "2026-10-10T18:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "binary-hacks-4-0-2026": {
    "winnersStatus": "not published",
@@ -564,14 +580,110 @@
    "checkedAt": "2026-11-16T12:49:58.654Z"
   },
   "biohacks-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "First Place Wearable Devices and Quality of Life Track",
+     "project": "Elevait",
+     "projectUrl": "https://devpost.com/software/elevait",
+     "team": "Joe Zhuo, Emily Huang, Luotong Shi, Jason Kam"
+    },
+    {
+     "place": "Best 3D Print, presented by Bambu Lab",
+     "project": "Elevait",
+     "projectUrl": "https://devpost.com/software/elevait",
+     "team": "Joe Zhuo, Emily Huang, Luotong Shi, Jason Kam"
+    },
+    {
+     "place": "First Place Overall",
+     "project": "Elevait",
+     "projectUrl": "https://devpost.com/software/elevait",
+     "team": "Joe Zhuo, Emily Huang, Luotong Shi, Jason Kam"
+    },
+    {
+     "place": "First Place Detection and Diagnostics Track",
+     "project": "Neuromotion",
+     "projectUrl": "https://devpost.com/software/neuromotion-23d176",
+     "team": "m4ddy890 Loudon, Ryan Mai"
+    },
+    {
+     "place": "[MLH] Best Use of Solana",
+     "project": "The Atlas Network",
+     "projectUrl": "https://devpost.com/software/atlas-j5cebo",
+     "team": "Seif Otefa, Osra Yardam"
+    },
+    {
+     "place": "Second Place Detection and Diagnostics Track",
+     "project": "The Atlas Network",
+     "projectUrl": "https://devpost.com/software/atlas-j5cebo",
+     "team": "Seif Otefa, Osra Yardam"
+    },
+    {
+     "place": "First Place Therapeutics and Delivery Track",
+     "project": "SONATA",
+     "projectUrl": "https://devpost.com/software/sonata-18wb43",
+     "team": "Stephanie LI"
+    },
+    {
+     "place": "Second Place Therapeutics and Delivery Track",
+     "project": "SpliceBridge",
+     "projectUrl": "https://devpost.com/software/splicebridge",
+     "team": "Bayley Nguyen, Sara Weng"
+    },
+    {
+     "place": "Second Place Wearable Devices and Quality of Life Track",
+     "project": "LouVoice",
+     "projectUrl": "https://devpost.com/software/louvoice",
+     "team": "Konrad Tabay, Neel Laroiya"
+    },
+    {
+     "place": "Third Place Wearable Devices and Quality of Life Track",
+     "project": "Ecko",
+     "projectUrl": "https://devpost.com/software/ecko-u0hgwc",
+     "team": "Eric Fu, Josh Gong"
+    },
+    {
+     "place": "[MLH] Best Use of Gemini API",
+     "project": "Aside",
+     "projectUrl": "https://devpost.com/software/aside",
+     "team": "Stephen Gatej, Julian Lee, Lucas, Shaheryar Afzaal"
+    },
+    {
+     "place": "[MLH] Best Use of ElevenLabs",
+     "project": "SpeakEasy",
+     "projectUrl": "https://devpost.com/software/speakeasy-t3nise",
+     "team": "Yasmin Altuwaijri, Nihal Inel, Nil A, Jose Daniel Rojas Dorantes"
+    },
+    {
+     "place": "[MLH] Best Use of Entire",
+     "project": "NueroSight",
+     "projectUrl": "https://devpost.com/software/nuerosight",
+     "team": "Azaan Khan, Prajit Balan"
+    },
+    {
+     "place": "[MLH] Best Use of Tiger Data",
+     "project": "JawTalk",
+     "projectUrl": "https://devpost.com/software/movetospeech",
+     "team": "Yuyue Jack Zhou, Ryan Chang, Daniel Yang"
+    },
+    {
+     "place": "[MLH] Best Use of Vultr",
+     "project": "Addo Labs",
+     "projectUrl": "https://devpost.com/software/addo-labs-bv08ig",
+     "team": "Jeremy Siu, 3LFLightt, Neo Prohnitchi, Henri Yan"
+    },
+    {
+     "place": "[MLH] Best Domain Name from GoDaddy Registry",
+     "project": "VoiceEver",
+     "projectUrl": "https://devpost.com/software/biohacks-7y38oc",
+     "team": "Gagan Bhattarai, Anasthecode Abdul Aal, ommy 2992"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://biohacksmcmaster.devpost.com/project-gallery",
    "endDate": "2026-11-08T15:00:00.000Z",
-   "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "black-code-collective-hacktoberfest-2026": {
    "winnersStatus": "not published",
@@ -581,7 +693,7 @@
    ],
    "endDate": "2026-10-24T04:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "blackout-2026": {
    "winnersStatus": "not published",
@@ -591,7 +703,7 @@
    ],
    "endDate": "2026-11-29T01:00:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "blackstart-data-centers-reforged-2026": {
    "winnersStatus": "not published",
@@ -601,7 +713,7 @@
    ],
    "endDate": "2026-10-30T19:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "blank-page-2026": {
    "winnersStatus": "not published",
@@ -611,7 +723,7 @@
    ],
    "endDate": "2026-10-17T21:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "boss-battle-2026": {
    "winnersStatus": "published",
@@ -659,7 +771,7 @@
    ],
    "endDate": "2026-11-21T07:45:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-a-thon-2026": {
    "winnersStatus": "not published",
@@ -669,7 +781,7 @@
    ],
    "endDate": "2026-10-17T17:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-for-canada-an-ai-hackathon-for-economic-resilience-2026": {
    "winnersStatus": "not published",
@@ -689,7 +801,7 @@
    ],
    "endDate": "2026-10-10T16:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-north-ship-something-real-2026": {
    "winnersStatus": "not published",
@@ -699,17 +811,89 @@
    ],
    "endDate": "2026-10-26T04:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-ship-shape-amazon-developer-hackathon-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "Fire TV Track - 1st Place",
+     "project": "Mantel: the living-room TV, in your family's words",
+     "projectUrl": "https://devpost.com/software/mantel-smax7u",
+     "team": "Marc Donovici"
+    },
+    {
+     "place": "Fire TV Track - 2nd Place",
+     "project": "Fire Motion",
+     "projectUrl": "https://devpost.com/software/fire-motion",
+     "team": "Karim Adel Amin Hussein"
+    },
+    {
+     "place": "Fire TV Track - 3rd Place",
+     "project": "Accomplice",
+     "projectUrl": "https://devpost.com/software/accomplice-ypecvw",
+     "team": "Dhiraj Kavuri"
+    },
+    {
+     "place": "Alexa+ Track - 1st Place",
+     "project": "Longtail: Alexa, call around for me",
+     "projectUrl": "https://devpost.com/software/longtail-alexa-call-around-for-me",
+     "team": "Yigitcan Kizil, Kelsie Sharp"
+    },
+    {
+     "place": "Alexa+ Track - 2nd Place",
+     "project": "Scaffold",
+     "projectUrl": "https://devpost.com/software/scaffold-sgmn1z",
+     "team": null
+    },
+    {
+     "place": "Alexa+ Track - 3rd Place",
+     "project": "Porchlight",
+     "projectUrl": "https://devpost.com/software/porchlight-9uw5q2",
+     "team": "Swapnajit Patra"
+    },
+    {
+     "place": "Bee Track - 1st Place",
+     "project": "Spee",
+     "projectUrl": "https://devpost.com/software/spee",
+     "team": "Kaung Zin Hein"
+    },
+    {
+     "place": "Bee Track - 2nd Place",
+     "project": "Firstday Go",
+     "projectUrl": "https://devpost.com/software/firstday",
+     "team": "Son Mai, byte owle"
+    },
+    {
+     "place": "Ring Track - 1st Place",
+     "project": "Pathlight",
+     "projectUrl": "https://devpost.com/software/pathlight-h29pjq",
+     "team": "Huy Mai"
+    },
+    {
+     "place": "Ring Track - 2nd Place",
+     "project": "Speed Alert",
+     "projectUrl": "https://devpost.com/software/speed-alert",
+     "team": "Gal Shenar"
+    },
+    {
+     "place": "AWS Builder Mini Challenge Winner",
+     "project": "Hometide",
+     "projectUrl": "https://devpost.com/software/hometide",
+     "team": "V V"
+    },
+    {
+     "place": "Open Source Mini Challenge Winner",
+     "project": "Remembee. Remember what you heard today",
+     "projectUrl": "https://devpost.com/software/remembee-remember-what-you-heard-today",
+     "team": "Kay Lerch"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://amazonappdev2026.devpost.com/project-gallery",
    "endDate": "2026-10-23T19:00:00.000Z",
-   "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-something-ai-cannot-do-alone-cal-2026": {
    "winnersStatus": "not published",
@@ -719,7 +903,7 @@
    ],
    "endDate": "2026-10-17T23:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-the-next-big-thing-with-ai-devmarketplace-2026": {
    "winnersStatus": "not published",
@@ -729,7 +913,7 @@
    ],
    "endDate": "2026-10-23T03:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "build-with-ai-basics-2026": {
    "winnersStatus": "published",
@@ -787,7 +971,7 @@
    ],
    "endDate": "2026-11-21T04:45:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "builders-day-by-hackunion-2026": {
    "winnersStatus": "not published",
@@ -799,6 +983,16 @@
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
    "checkedAt": "2026-11-23T14:46:21.832Z"
   },
+  "buildhybridai-2026": {
+   "winnersStatus": "not published",
+   "winners": [],
+   "checked": [
+    "devpost"
+   ],
+   "endDate": "2026-11-30T22:00:00.000Z",
+   "firstCheckedAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
+  },
   "buildyourownwebsite-2026": {
    "winnersStatus": "not published",
    "winners": [],
@@ -807,7 +1001,7 @@
    ],
    "endDate": "2026-11-25T15:30:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "buksi-site-stem-innovation-and-talent-expo-2026-only-for-bukit-sion-students": {
    "winnersStatus": "published",
@@ -931,7 +1125,7 @@
    ],
    "endDate": "2026-10-17T23:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "cal-hacks-13-0-2026": {
    "winnersStatus": "published",
@@ -1521,7 +1715,7 @@
    ],
    "endDate": "2026-10-22T17:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "case-closed-2026": {
    "winnersStatus": "not published",
@@ -1673,7 +1867,7 @@
    ],
    "endDate": "2026-10-25T00:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "code-clash-2026": {
    "winnersStatus": "published",
@@ -1727,7 +1921,7 @@
    ],
    "endDate": "2026-11-25T23:00:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "code-vidya-hack-days-2026": {
    "winnersStatus": "not published",
@@ -1747,7 +1941,7 @@
    ],
    "endDate": "2026-10-24T07:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "codebox-hacks-2026": {
    "winnersStatus": "not published",
@@ -1777,7 +1971,7 @@
    ],
    "endDate": "2026-10-25T22:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "codeml-2026": {
    "winnersStatus": "not published",
@@ -1797,7 +1991,7 @@
    ],
    "endDate": "2026-10-30T11:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "codestorm-2026-futureforge": {
    "winnersStatus": "not published",
@@ -1807,7 +2001,7 @@
    ],
    "endDate": "2026-10-15T18:29:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "codeutsava-x-0-2026": {
    "winnersStatus": "not published",
@@ -1867,7 +2061,7 @@
    ],
    "endDate": "2026-10-25T08:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "cognition-gamejam-26-2026": {
    "winnersStatus": "not published",
@@ -1967,7 +2161,7 @@
    ],
    "endDate": "2026-10-13T05:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "compsphere-12-2026": {
    "winnersStatus": "not published",
@@ -1987,7 +2181,7 @@
    ],
    "endDate": "2026-10-23T19:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "createathon-2026": {
    "winnersStatus": "not published",
@@ -1997,7 +2191,7 @@
    ],
    "endDate": "2026-10-31T21:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "crownhacks-2026": {
    "winnersStatus": "published",
@@ -2059,7 +2253,7 @@
    ],
    "endDate": "2026-11-30T08:00:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "csi-renaissance-26-27-2026": {
    "winnersStatus": "not published",
@@ -2069,7 +2263,7 @@
    ],
    "endDate": "2026-10-16T11:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "cswn-ai-build-challenge-2026": {
    "winnersStatus": "not published",
@@ -2089,7 +2283,7 @@
    ],
    "endDate": "2026-11-10T22:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "cusehacks-2026": {
    "winnersStatus": "not published",
@@ -2109,7 +2303,7 @@
    ],
    "endDate": "2026-11-22T04:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "cyber-hawk-hack-days-2026": {
    "winnersStatus": "not published",
@@ -2177,7 +2371,7 @@
    ],
    "endDate": "2026-11-10T22:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "deal-flow-nyc-s-first-vc-hackathon-betaworks-2026": {
    "winnersStatus": "not published",
@@ -2187,7 +2381,7 @@
    ],
    "endDate": "2026-10-24T20:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "decentrahack-2-0-2026": {
    "winnersStatus": "not published",
@@ -2207,7 +2401,7 @@
    ],
    "endDate": "2026-10-10T07:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "demo-student-hackathon-2026": {
    "winnersStatus": "not published",
@@ -2291,7 +2485,7 @@
    ],
    "endDate": "2026-11-21T14:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "devhack-2026": {
    "winnersStatus": "not published",
@@ -2311,7 +2505,7 @@
    ],
    "endDate": "2026-11-28T18:30:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "dfa-design-sprint-2026": {
    "winnersStatus": "not published",
@@ -3093,7 +3287,7 @@
    ],
    "endDate": "2026-10-25T15:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "emberhacks-day-2026": {
    "winnersStatus": "published",
@@ -3131,7 +3325,7 @@
    ],
    "endDate": "2026-10-27T12:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ensign-build-2026": {
    "winnersStatus": "not published",
@@ -3141,7 +3335,7 @@
    ],
    "endDate": "2026-10-10T16:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ethkochi-2026": {
    "winnersStatus": "not published",
@@ -3154,14 +3348,74 @@
    "checkedAt": "2026-11-02T12:31:03.112Z"
   },
   "ethnohack-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "1st Prize Track 1",
+     "project": "Ethnotrace",
+     "projectUrl": "https://devpost.com/software/ethnotrace",
+     "team": "Nikolay Machev, Alex Karadjov"
+    },
+    {
+     "place": "1st Prize Track 2",
+     "project": "Ethno_PAIR",
+     "projectUrl": "https://devpost.com/software/ethno_pair",
+     "team": "Jenna Jeffway, Chiara Marie Dassow, Daria Kochenko"
+    },
+    {
+     "place": "1st Prize Track 3",
+     "project": "Harvester Risk Atlas",
+     "projectUrl": "https://devpost.com/software/harvester-risk-atlas",
+     "team": "Vilale, Alicia Jhyle, Yuan Andrei C. Mariano"
+    },
+    {
+     "place": "1st Prize Track 4",
+     "project": "HerbaGuard",
+     "projectUrl": "https://devpost.com/software/herbaguard",
+     "team": "Diellart Mulolli, Gresa Hasani, Lizë Syla"
+    },
+    {
+     "place": "Best AI Solution",
+     "project": "Plant2Drug AI",
+     "projectUrl": "https://devpost.com/software/plant2drug-ai",
+     "team": "Eva Kourtzelli, Taxiarchoula Kalamata, Ioannis Charatsiaris, Paraskevi Dimitrakou"
+    },
+    {
+     "place": "Best Student Team",
+     "project": "Decouple",
+     "projectUrl": "https://devpost.com/software/decouple",
+     "team": "Apostolos Dedeloudis, Panos Georgakopoulos"
+    },
+    {
+     "place": "Best Scientific Rigor Award",
+     "project": "Rhizotomos",
+     "projectUrl": "https://devpost.com/software/rhizotomos",
+     "team": "Sanchay Singh"
+    },
+    {
+     "place": "Most Innovative Application",
+     "project": "EthnoHarvest by Ecoroots",
+     "projectUrl": "https://devpost.com/software/ethnoharvest",
+     "team": "Shruthi Viswanathan, Vishnu Sundhan"
+    },
+    {
+     "place": "Best Community Impact",
+     "project": "Plant Librarian",
+     "projectUrl": "https://devpost.com/software/up-hackathon",
+     "team": "Rizonë Hyseni, Rrezon Ibishi, Dua Bilalli, Sara Kycyku"
+    },
+    {
+     "place": "Best Collaboration Prize",
+     "project": "EthnoLens AI",
+     "projectUrl": "https://devpost.com/software/ethnolens-ai-7jm560",
+     "team": "Jeta Syla, Dafina Keqmezi, Erëza Ismajli"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://ethnohack2026.devpost.com/project-gallery",
    "endDate": "2026-11-08T09:00:00.000Z",
-   "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "eurekadev-2026": {
    "winnersStatus": "published",
@@ -3303,7 +3557,7 @@
    ],
    "endDate": "2026-10-24T23:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "frontier-cascadia-2026": {
    "winnersStatus": "not published",
@@ -3323,7 +3577,7 @@
    ],
    "endDate": "2026-11-04T00:15:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "fuse-society-blueprint-2026": {
    "winnersStatus": "not published",
@@ -3333,7 +3587,7 @@
    ],
    "endDate": "2026-10-31T04:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "fusionix2026": {
    "winnersStatus": "not published",
@@ -3397,7 +3651,7 @@
    ],
    "endDate": "2026-11-22T03:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "gear-up-hacks-2026": {
    "winnersStatus": "not published",
@@ -3407,7 +3661,7 @@
    ],
    "endDate": "2026-10-24T22:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "geauxhack-2026": {
    "winnersStatus": "not published",
@@ -3417,7 +3671,7 @@
    ],
    "endDate": "2026-10-25T17:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "gemini-event-hackmatrix-2026": {
    "winnersStatus": "not published",
@@ -3447,7 +3701,7 @@
    ],
    "endDate": "2026-11-21T12:15:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "general-learning-hacks-2026": {
    "winnersStatus": "not published",
@@ -3467,7 +3721,7 @@
    ],
    "endDate": "2026-10-10T20:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "girlathon-4-0-2026": {
    "winnersStatus": "not published",
@@ -3657,7 +3911,7 @@
    ],
    "endDate": "2026-10-25T11:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "glitchfiesta-2026": {
    "winnersStatus": "not published",
@@ -3670,14 +3924,242 @@
    "checkedAt": "2026-11-23T14:46:21.832Z"
   },
   "global-ai-builder-s-challenge-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "1st Place Overall",
+     "project": "HOUND",
+     "projectUrl": "https://devpost.com/software/hound-hbuxap",
+     "team": "Rishith Chennupati, Junsu Park, Mario Lin"
+    },
+    {
+     "place": "Best AI Hardware & Robotics Project",
+     "project": "HOUND",
+     "projectUrl": "https://devpost.com/software/hound-hbuxap",
+     "team": "Rishith Chennupati, Junsu Park, Mario Lin"
+    },
+    {
+     "place": "Best AI Engineering",
+     "project": "HOUND",
+     "projectUrl": "https://devpost.com/software/hound-hbuxap",
+     "team": "Rishith Chennupati, Junsu Park, Mario Lin"
+    },
+    {
+     "place": "Organizer’s Favorite Award",
+     "project": "HOUND",
+     "projectUrl": "https://devpost.com/software/hound-hbuxap",
+     "team": "Rishith Chennupati, Junsu Park, Mario Lin"
+    },
+    {
+     "place": "Best Demo & Presentation",
+     "project": "HOUND",
+     "projectUrl": "https://devpost.com/software/hound-hbuxap",
+     "team": "Rishith Chennupati, Junsu Park, Mario Lin"
+    },
+    {
+     "place": "2nd Place Overall",
+     "project": "Ghostrun",
+     "projectUrl": "https://devpost.com/software/ghostrun",
+     "team": "ruby 570"
+    },
+    {
+     "place": "Best AI Agent",
+     "project": "Ghostrun",
+     "projectUrl": "https://devpost.com/software/ghostrun",
+     "team": "ruby 570"
+    },
+    {
+     "place": "3rd Place Overall",
+     "project": "Redline",
+     "projectUrl": "https://devpost.com/software/redline-5hn3dk",
+     "team": "Ayush Gade"
+    },
+    {
+     "place": "Best AI for Education",
+     "project": "Redline",
+     "projectUrl": "https://devpost.com/software/redline-5hn3dk",
+     "team": "Ayush Gade"
+    },
+    {
+     "place": "4th Place Overall",
+     "project": "CalmAid",
+     "projectUrl": "https://devpost.com/software/calmaid",
+     "team": "Paul Vincent Friepes"
+    },
+    {
+     "place": "Best AI for Health & Wellness",
+     "project": "CalmAid",
+     "projectUrl": "https://devpost.com/software/calmaid",
+     "team": "Paul Vincent Friepes"
+    },
+    {
+     "place": "5th Place Overall",
+     "project": "Samjho: Understand Any Letter, In Your Language",
+     "projectUrl": "https://devpost.com/software/samjho-understand-any-letter-in-your-language",
+     "team": "Shishira Muralidhara"
+    },
+    {
+     "place": "Best AI for Accessibility",
+     "project": "Samjho: Understand Any Letter, In Your Language",
+     "projectUrl": "https://devpost.com/software/samjho-understand-any-letter-in-your-language",
+     "team": "Shishira Muralidhara"
+    },
+    {
+     "place": "6th Place Overall",
+     "project": "StepCheck",
+     "projectUrl": "https://devpost.com/software/stepcheck-tclvg4",
+     "team": "Rithwik Ponnana"
+    },
+    {
+     "place": "7th Place Overall",
+     "project": "Backseat",
+     "projectUrl": "https://devpost.com/software/backseat-jf3roe",
+     "team": "Gaon Park"
+    },
+    {
+     "place": "Originality Award",
+     "project": "Backseat",
+     "projectUrl": "https://devpost.com/software/backseat-jf3roe",
+     "team": "Gaon Park"
+    },
+    {
+     "place": "8th Place Overall",
+     "project": "Semak Mesej",
+     "projectUrl": "https://devpost.com/software/semak-mesej",
+     "team": "Shermaine Shi Min Yap"
+    },
+    {
+     "place": "Best AI for Community Impact",
+     "project": "Semak Mesej",
+     "projectUrl": "https://devpost.com/software/semak-mesej",
+     "team": "Shermaine Shi Min Yap"
+    },
+    {
+     "place": "9th Place Overall",
+     "project": "LifePath",
+     "projectUrl": "https://devpost.com/software/lifepath-n63w0h",
+     "team": "Gg Dd"
+    },
+    {
+     "place": "10th Place Overall",
+     "project": "Somnibeat",
+     "projectUrl": "https://devpost.com/software/somnibeat-57dsan",
+     "team": "Jeong Hanju"
+    },
+    {
+     "place": "Best AI Data & Prediction Project",
+     "project": "Somnibeat",
+     "projectUrl": "https://devpost.com/software/somnibeat-57dsan",
+     "team": "Jeong Hanju"
+    },
+    {
+     "place": "Best Multimodal AI Project",
+     "project": "CatchUp Local",
+     "projectUrl": "https://devpost.com/software/catchup-local",
+     "team": "育瑄 張"
+    },
+    {
+     "place": "Best Conversational AI Experience",
+     "project": "CodeViva",
+     "projectUrl": "https://devpost.com/software/codeviva-x1a6yk",
+     "team": "Nafis Ahmed"
+    },
+    {
+     "place": "Best AI Knowledge & Research Tool",
+     "project": "FoliaTrace AI",
+     "projectUrl": "https://devpost.com/software/foliatrace-ai-lmtskd",
+     "team": "Chin Hao Hsu"
+    },
+    {
+     "place": "Best Creative AI Tool",
+     "project": "Duetify",
+     "projectUrl": "https://devpost.com/software/duetify",
+     "team": "Arleen April Chong"
+    },
+    {
+     "place": "Best AI for Productivity & Automation",
+     "project": "BidScan",
+     "projectUrl": "https://devpost.com/software/bidscan",
+     "team": "muhoboyka42 Fedianin"
+    },
+    {
+     "place": "Best AI for Sustainability",
+     "project": "Canopy Compare",
+     "projectUrl": "https://devpost.com/software/canopy-compare",
+     "team": "逸舟 张"
+    },
+    {
+     "place": "Best AI Game",
+     "project": "knowhere",
+     "projectUrl": "https://devpost.com/software/knowhere-sfj7e1",
+     "team": "omee alam, Nazifa Jahan"
+    },
+    {
+     "place": "Best Design & User Experience",
+     "project": "Alcove",
+     "projectUrl": "https://devpost.com/software/alcove-xb7ye4",
+     "team": "Vivek Bharadwaj"
+    },
+    {
+     "place": "Best Developer Tool",
+     "project": "Countersign",
+     "projectUrl": "https://devpost.com/software/countersign-f4m80o",
+     "team": "Moeen Shahid, nathan jia"
+    },
+    {
+     "place": "People’s Choice Award",
+     "project": "ATLAS AI — Autonomous Cloud Intelligence",
+     "projectUrl": "https://devpost.com/software/atlas-ai-autonomous-cloud-intelligence",
+     "team": "putera puteraaqmal"
+    },
+    {
+     "place": "Honorable Mention",
+     "project": "Septris: Which ICU Patient to Check Next",
+     "projectUrl": "https://devpost.com/software/septris-which-icu-patient-to-check-next",
+     "team": "Aaron Qin, Miheer Parasnis, Reyansh Maheshwari"
+    },
+    {
+     "place": "Honorable Mention",
+     "project": "Misconception MRI",
+     "projectUrl": "https://devpost.com/software/misconception-mri-uql6wh",
+     "team": "Emmanuel Ikeme"
+    },
+    {
+     "place": "Honorable Mention",
+     "project": "StudyMate - Verified Quizzes From Your Own Notes",
+     "projectUrl": "https://devpost.com/software/studymate-verified-quizzes-from-your-own-notes",
+     "team": "VO DUY TUAN NGUYEN"
+    },
+    {
+     "place": "Honorable Mention",
+     "project": "SolarTales — VR Solar System × AI Space Classroom",
+     "projectUrl": "https://devpost.com/software/solartales-vr-solar-system-x-ai-space-classroom",
+     "team": "Junye Chen"
+    },
+    {
+     "place": "Honorable Mention",
+     "project": "PaperPilot – a local AI research assistant",
+     "projectUrl": "https://devpost.com/software/paperpilot-a-local-ai-research-assistant",
+     "team": "Gul Nil Kayalioglu"
+    },
+    {
+     "place": "Honorable Mention",
+     "project": "Faultline",
+     "projectUrl": "https://devpost.com/software/faultline-mdfaio",
+     "team": "Vaibhav Shintre"
+    },
+    {
+     "place": "Best Use of Prune",
+     "project": "SYNAPSE",
+     "projectUrl": "https://devpost.com/software/synapse-khcxj5",
+     "team": "Pranav Pokkula"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://global-ai-builders-challenge.devpost.com/project-gallery",
    "endDate": "2026-11-28T23:00:00.000Z",
-   "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "global-psyops-hackathon-2026": {
    "winnersStatus": "not published",
@@ -3907,7 +4389,7 @@
    ],
    "endDate": "2026-11-17T22:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "gtransformer-ai-buildathon-2026-ai-for-global-good": {
    "winnersStatus": "not published",
@@ -3917,7 +4399,7 @@
    ],
    "endDate": "2026-11-15T20:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack-26-2026": {
    "winnersStatus": "not published",
@@ -3937,7 +4419,7 @@
    ],
    "endDate": "2026-11-15T19:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack-apertus-2026": {
    "winnersStatus": "not published",
@@ -3947,7 +4429,7 @@
    ],
    "endDate": "2026-10-16T10:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack-atlantic-2026": {
    "winnersStatus": "not published",
@@ -4054,7 +4536,7 @@
    ],
    "endDate": "2026-10-21T18:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack-knowvy-1-2026": {
    "winnersStatus": "not published",
@@ -4216,7 +4698,7 @@
    ],
    "endDate": "2026-11-15T17:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack-the-weather-2026": {
    "winnersStatus": "published",
@@ -4484,7 +4966,7 @@
    ],
    "endDate": "2026-11-01T11:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack2heal-2-0-global-healthcare-innovation-hackathon-2026": {
    "winnersStatus": "not published",
@@ -4504,7 +4986,7 @@
    ],
    "endDate": "2026-10-15T04:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hack4brahma-2-0-2026": {
    "winnersStatus": "not published",
@@ -4524,7 +5006,7 @@
    ],
    "endDate": "2026-11-25T06:15:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackbios-2k26-2026": {
    "winnersStatus": "not published",
@@ -4534,7 +5016,7 @@
    ],
    "endDate": "2026-10-10T05:40:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackcamp-2026": {
    "winnersStatus": "published",
@@ -4710,7 +5192,7 @@
    ],
    "endDate": "2026-10-18T16:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackfw-made-challenge-2026": {
    "winnersStatus": "published",
@@ -4932,7 +5414,7 @@
    ],
    "endDate": "2026-10-11T03:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackinverse-1-0-2026": {
    "winnersStatus": "not published",
@@ -4942,7 +5424,7 @@
    ],
    "endDate": "2026-10-11T12:22:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackit-2026": {
    "winnersStatus": "not published",
@@ -4952,7 +5434,7 @@
    ],
    "endDate": "2026-10-20T16:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackitsnova-2026": {
    "winnersStatus": "not published",
@@ -4962,7 +5444,7 @@
    ],
    "endDate": "2026-10-15T21:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackkentucky-2026": {
    "winnersStatus": "not published",
@@ -4982,7 +5464,7 @@
    ],
    "endDate": "2026-10-27T05:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackmty-2026": {
    "winnersStatus": "not published",
@@ -5002,7 +5484,7 @@
    ],
    "endDate": "2026-11-15T07:30:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hacknex-season-2-2026": {
    "winnersStatus": "not published",
@@ -5048,7 +5530,7 @@
    ],
    "endDate": "2026-11-01T06:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackohi-o-2026": {
    "winnersStatus": "not published",
@@ -5058,7 +5540,7 @@
    ],
    "endDate": "2026-10-25T14:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackophobia-2026": {
    "winnersStatus": "not published",
@@ -5078,7 +5560,7 @@
    ],
    "endDate": "2026-11-13T22:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackphs-2026": {
    "winnersStatus": "published",
@@ -5380,7 +5862,7 @@
    ],
    "endDate": "2026-10-11T17:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackspire-26-2026": {
    "winnersStatus": "not published",
@@ -5400,7 +5882,7 @@
    ],
    "endDate": "2026-10-18T07:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hacktoberfest-hack-day-feni-2026": {
    "winnersStatus": "published",
@@ -5438,7 +5920,7 @@
    ],
    "endDate": "2026-10-26T18:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hacktopus-fe-2026": {
    "winnersStatus": "not published",
@@ -5448,7 +5930,7 @@
    ],
    "endDate": "2026-10-16T10:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hacktually-hacktoberfest-hackmerced-2026": {
    "winnersStatus": "published",
@@ -5498,7 +5980,7 @@
    ],
    "endDate": "2026-10-11T14:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackucd-x-stripe-2026": {
    "winnersStatus": "not published",
@@ -5508,7 +5990,7 @@
    ],
    "endDate": "2026-10-10T15:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackverse-2026": {
    "winnersStatus": "not published",
@@ -5548,7 +6030,7 @@
    ],
    "endDate": "2026-11-25T18:15:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hackyard-build-2026-24-hour-hackathon-at-iit-guwahati": {
    "winnersStatus": "not published",
@@ -5558,7 +6040,7 @@
    ],
    "endDate": "2026-10-10T18:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "haven-las-vegas-2026": {
    "winnersStatus": "not published",
@@ -5568,7 +6050,7 @@
    ],
    "endDate": "2026-11-16T01:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "haven-princeton-game-jam-high-school-2026": {
    "winnersStatus": "not published",
@@ -5578,7 +6060,7 @@
    ],
    "endDate": "2026-11-15T02:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "haven-richmond-2026": {
    "winnersStatus": "not published",
@@ -5588,7 +6070,7 @@
    ],
    "endDate": "2026-11-16T04:45:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "haven-seattle-2026": {
    "winnersStatus": "not published",
@@ -5598,7 +6080,7 @@
    ],
    "endDate": "2026-11-16T01:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "health-hackathon-3-0-2026": {
    "winnersStatus": "not published",
@@ -5608,7 +6090,7 @@
    ],
    "endDate": "2026-10-31T04:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "healthlink-life-sciences-hackathon-2026": {
    "winnersStatus": "not published",
@@ -5680,7 +6162,7 @@
    ],
    "endDate": "2026-11-11T04:45:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "howdyhack-2026": {
    "winnersStatus": "not published",
@@ -5690,7 +6172,7 @@
    ],
    "endDate": "2026-10-25T18:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "htcj-proof-aviation-futures-challenge-2026": {
    "winnersStatus": "published",
@@ -5734,7 +6216,7 @@
    ],
    "endDate": "2026-10-15T03:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hybrid-micro-mouse-challenge-2026": {
    "winnersStatus": "not published",
@@ -5744,7 +6226,7 @@
    ],
    "endDate": "2026-10-29T10:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "hyperbloom-october-ui-ux-and-web-design-2026": {
    "winnersStatus": "published",
@@ -5798,7 +6280,7 @@
    ],
    "endDate": "2026-11-03T08:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "icehacks-2026": {
    "winnersStatus": "published",
@@ -5906,7 +6388,7 @@
    ],
    "endDate": "2026-10-24T18:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "indux-5-0-2026": {
    "winnersStatus": "not published",
@@ -5916,7 +6398,7 @@
    ],
    "endDate": "2026-10-20T16:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "indy-init-2026": {
    "winnersStatus": "not published",
@@ -5926,7 +6408,7 @@
    ],
    "endDate": "2026-11-07T22:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "innohacks-4-0-2026": {
    "winnersStatus": "not published",
@@ -5936,7 +6418,7 @@
    ],
    "endDate": "2026-10-11T06:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "innosprint2-0-2026": {
    "winnersStatus": "not published",
@@ -5946,7 +6428,7 @@
    ],
    "endDate": "2026-10-24T11:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "innovatela-x-dual-use-hackathon-2026": {
    "winnersStatus": "not published",
@@ -5956,7 +6438,7 @@
    ],
    "endDate": "2026-10-17T14:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "intermountain-quantum-competition-2026": {
    "winnersStatus": "published",
@@ -6022,7 +6504,7 @@
    ],
    "endDate": "2026-10-20T11:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "internwell-hack2-0-2026": {
    "winnersStatus": "not published",
@@ -6032,7 +6514,7 @@
    ],
    "endDate": "2026-10-24T18:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "jagriti-hacks-2026": {
    "winnersStatus": "not published",
@@ -6092,7 +6574,7 @@
    ],
    "endDate": "2026-10-27T05:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "kerfuffle-at-the-foobar-2026": {
    "winnersStatus": "not published",
@@ -6113,6 +6595,16 @@
    "endDate": "2026-09-24T22:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
    "checkedAt": "2026-11-23T14:46:21.832Z"
+  },
+  "kiroween-2026": {
+   "winnersStatus": "not published",
+   "winners": [],
+   "checked": [
+    "devpost"
+   ],
+   "endDate": "2026-12-04T22:00:00.000Z",
+   "firstCheckedAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "kjsse-csi-gemini-hackday-2026": {
    "winnersStatus": "not published",
@@ -6160,7 +6652,7 @@
    ],
    "endDate": "2026-11-22T15:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "kurukshetra-ctf-2026": {
    "winnersStatus": "not published",
@@ -6180,7 +6672,7 @@
    ],
    "endDate": "2026-10-31T02:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "larphacks-2026": {
    "winnersStatus": "not published",
@@ -6190,7 +6682,7 @@
    ],
    "endDate": "2026-11-01T23:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "latinos-x-ai-hackathon-nyc-2026": {
    "winnersStatus": "published",
@@ -6234,7 +6726,7 @@
    ],
    "endDate": "2026-11-20T22:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "lean-in-hacks-8-0-2026": {
    "winnersStatus": "not published",
@@ -6244,7 +6736,7 @@
    ],
    "endDate": "2026-11-02T17:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "learn-ar-with-specs-2026": {
    "winnersStatus": "not published",
@@ -6254,7 +6746,7 @@
    ],
    "endDate": "2026-11-09T22:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "learn-to-hack-matlab-edition-2026": {
    "winnersStatus": "not published",
@@ -6264,7 +6756,7 @@
    ],
    "endDate": "2026-10-30T07:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "life-after-code-2026": {
    "winnersStatus": "published",
@@ -6388,7 +6880,7 @@
    ],
    "endDate": "2026-11-29T20:00:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "lovhack-season-3-2026": {
    "winnersStatus": "published",
@@ -6444,7 +6936,7 @@
    ],
    "endDate": "2026-11-15T01:30:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "mac-athon-2026": {
    "winnersStatus": "not published",
@@ -7088,7 +7580,7 @@
    ],
    "endDate": "2026-11-08T17:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "mergetober-2026": {
    "winnersStatus": "not published",
@@ -7098,7 +7590,7 @@
    ],
    "endDate": "2026-11-01T06:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "meta-connect-web-apps-creator-hackathon-2026": {
    "winnersStatus": "not published",
@@ -7118,7 +7610,7 @@
    ],
    "endDate": "2026-11-18T20:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "metamorph-2-0-2026": {
    "winnersStatus": "published",
@@ -7190,7 +7682,7 @@
    ],
    "endDate": "2026-10-31T18:15:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "mistral-x-elastic-hackathon-2026": {
    "winnersStatus": "not published",
@@ -7210,7 +7702,7 @@
    ],
    "endDate": "2026-10-16T17:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "mlh-hacktoberfest-2026": {
    "winnersStatus": "not published",
@@ -7220,7 +7712,7 @@
    ],
    "endDate": "2026-10-16T18:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "mlh-hacktoberfest-hack-day-teens-delhi-x-elevenlabs-2026": {
    "winnersStatus": "not published",
@@ -7230,7 +7722,7 @@
    ],
    "endDate": "2026-10-17T09:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "mtc-x-grammarly-agents-in-action-2026": {
    "winnersStatus": "not published",
@@ -7240,7 +7732,7 @@
    ],
    "endDate": "2026-10-17T03:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "muba-blockchain-hackathon-2026": {
    "winnersStatus": "published",
@@ -7588,7 +8080,7 @@
    ],
    "endDate": "2026-10-23T00:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "nebius-x-nvidia-global-ai-hackathon-2026": {
    "winnersStatus": "not published",
@@ -7598,7 +8090,7 @@
    ],
    "endDate": "2026-10-30T17:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "neighborhood-hacks-2026": {
    "winnersStatus": "published",
@@ -7890,7 +8382,7 @@
    ],
    "endDate": "2026-10-23T11:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "nextspark-hacks-2026": {
    "winnersStatus": "published",
@@ -7940,17 +8432,71 @@
    ],
    "endDate": "2026-10-23T18:29:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "norcal-hacks-27-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "Overall Winner",
+     "project": "IndeX",
+     "projectUrl": "https://devpost.com/software/index-gxwcut",
+     "team": "Varun Chilukuri"
+    },
+    {
+     "place": "Track Winner",
+     "project": "Bill X-ray",
+     "projectUrl": "https://devpost.com/software/bill-x-ray",
+     "team": "Arnav Singh"
+    },
+    {
+     "place": "Track Winner",
+     "project": "NewtonLab",
+     "projectUrl": "https://devpost.com/software/newtonlab",
+     "team": "Thirumaran S L"
+    },
+    {
+     "place": "Track Winner",
+     "project": "Cascade",
+     "projectUrl": "https://devpost.com/software/cascade-zknecj",
+     "team": "Pranav Shripannavar, Sahil Karande"
+    },
+    {
+     "place": "Track Winner",
+     "project": "GridZero",
+     "projectUrl": "https://devpost.com/software/gridzero",
+     "team": "MUI GOKU"
+    },
+    {
+     "place": "Track Winner",
+     "project": "GDC Lens",
+     "projectUrl": "https://devpost.com/software/gdc-lens-50j96w",
+     "team": null
+    },
+    {
+     "place": "Most Creative",
+     "project": "AEGIS-PAN",
+     "projectUrl": "https://devpost.com/software/aegis-pan",
+     "team": "madara uchiha"
+    },
+    {
+     "place": "Best Pitch",
+     "project": "Somno",
+     "projectUrl": "https://devpost.com/software/somno-wmnvsx",
+     "team": "Nipun Dhawan"
+    },
+    {
+     "place": "Most Impactful",
+     "project": "CogNivo",
+     "projectUrl": "https://devpost.com/software/cognivo-vd6wyt",
+     "team": "Shefali Mariam, Meghna Anil"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://norcal-hacks-27.devpost.com/project-gallery",
    "endDate": "2026-11-15T16:00:00.000Z",
-   "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ntu-x-st-engineering-hackathon-2026": {
    "winnersStatus": "not published",
@@ -7960,17 +8506,35 @@
    ],
    "endDate": "2026-10-18T16:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "obscura-satellite-ai-research-challenge-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "1st Place",
+     "project": "OBSCURA: Multimodal Remote Sensing for Atmospheric Signals",
+     "projectUrl": "https://devpost.com/software/obscura-multimodal-remote-sensing-for-atmospheric-signals",
+     "team": "Muhammad Faheem"
+    },
+    {
+     "place": "2nd Place",
+     "project": "OBSCURA: Physics-Informed Multimodal Sentinel-2 Ensemble",
+     "projectUrl": "https://devpost.com/software/obscura-physics-informed-multimodal-sentinel-2-ensemble",
+     "team": "SaiyidinaFadhailAmal Amal"
+    },
+    {
+     "place": "3rd Place",
+     "project": "Satellite-Based-Atmospheric-Signal-Prediction",
+     "projectUrl": "https://devpost.com/software/satellite-based-atmospheric-signal-prediction",
+     "team": "Maria Nadeem, Mehak Iftikhar, Maria Aqdas, Anila Bukhari"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://obscura.devpost.com/project-gallery",
    "endDate": "2026-11-24T15:00:00.000Z",
-   "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ocsefhacks-3-2026": {
    "winnersStatus": "published",
@@ -8178,7 +8742,7 @@
    ],
    "endDate": "2026-10-27T06:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "origins-2026": {
    "winnersStatus": "not published",
@@ -8328,7 +8892,7 @@
    ],
    "endDate": "2026-10-24T22:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ozge-test-2026": {
    "winnersStatus": "not published",
@@ -8348,7 +8912,7 @@
    ],
    "endDate": "2026-11-12T20:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "pec-hacks-4-0-2026": {
    "winnersStatus": "not published",
@@ -8368,7 +8932,7 @@
    ],
    "endDate": "2026-10-25T01:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "planet-resilience-innovation-for-sustainable-impact-hackathon-2026": {
    "winnersStatus": "not published",
@@ -8398,7 +8962,7 @@
    ],
    "endDate": "2026-11-06T22:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "practice-submission-2026": {
    "winnersStatus": "not published",
@@ -8438,7 +9002,7 @@
    ],
    "endDate": "2026-10-09T06:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "protohacks-2026": {
    "winnersStatus": "published",
@@ -8488,7 +9052,7 @@
    ],
    "endDate": "2026-11-05T16:45:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "qloo-agentic-hackathon-2026": {
    "winnersStatus": "published",
@@ -8526,7 +9090,7 @@
    ],
    "endDate": "2026-10-10T14:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "quanthacks-2026": {
    "winnersStatus": "not published",
@@ -8536,7 +9100,7 @@
    ],
    "endDate": "2026-10-24T14:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "recruit-holdings-hackathon-innovation-cup-2026": {
    "winnersStatus": "not published",
@@ -8556,7 +9120,7 @@
    ],
    "endDate": "2026-10-11T16:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "recursion-edition-ii-2026": {
    "winnersStatus": "not published",
@@ -8616,7 +9180,7 @@
    ],
    "endDate": "2026-11-08T15:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "renderjuice-blender-animation-and-programmatic-rendering-contest-2026": {
    "winnersStatus": "not published",
@@ -8636,7 +9200,7 @@
    ],
    "endDate": "2026-10-25T23:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "respawn-2026": {
    "winnersStatus": "not published",
@@ -8646,7 +9210,7 @@
    ],
    "endDate": "2026-10-16T03:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "respira-hackathon-2026": {
    "winnersStatus": "not published",
@@ -8657,6 +9221,16 @@
    "endDate": "2026-10-03T10:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
    "checkedAt": "2026-11-30T15:35:13.380Z"
+  },
+  "revolution-2026": {
+   "winnersStatus": "not published",
+   "winners": [],
+   "checked": [
+    "devpost"
+   ],
+   "endDate": "2026-12-06T22:00:00.000Z",
+   "firstCheckedAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "roadstar-hackathon-2026": {
    "winnersStatus": "not published",
@@ -8686,7 +9260,7 @@
    ],
    "endDate": "2026-10-11T21:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "rutgers-x-elastic-hackathon-2026": {
    "winnersStatus": "not published",
@@ -8706,7 +9280,7 @@
    ],
    "endDate": "2026-11-22T22:00:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "sand-hacks-2026": {
    "winnersStatus": "published",
@@ -8814,7 +9388,7 @@
    ],
    "endDate": "2026-11-14T22:00:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "scuffathon-2026": {
    "winnersStatus": "published",
@@ -8852,7 +9426,7 @@
    ],
    "endDate": "2026-10-19T05:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "searchhack-build-the-next-layer-of-ai-search-2026": {
    "winnersStatus": "published",
@@ -8890,7 +9464,7 @@
    ],
    "endDate": "2026-10-18T19:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "sephacks-2026": {
    "winnersStatus": "not published",
@@ -8900,7 +9474,7 @@
    ],
    "endDate": "2026-10-17T21:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "sftechweek-decision-grade-ai-stanford-a-buildathon-on-llm-trust-2026": {
    "winnersStatus": "not published",
@@ -8910,7 +9484,7 @@
    ],
    "endDate": "2026-10-10T22:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "shared-os-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9046,7 +9620,7 @@
    ],
    "endDate": "2026-11-06T02:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "shiva-tech-prompt-wars-2026": {
    "winnersStatus": "not published",
@@ -9056,7 +9630,7 @@
    ],
    "endDate": "2026-10-09T18:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "signal-labs-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9142,7 +9716,7 @@
    ],
    "endDate": "2026-10-29T02:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "spu-hacks-2026": {
    "winnersStatus": "not published",
@@ -9152,7 +9726,7 @@
    ],
    "endDate": "2026-10-18T15:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "srijan-setu-2026": {
    "winnersStatus": "not published",
@@ -9162,7 +9736,7 @@
    ],
    "endDate": "2026-10-24T04:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "start-hack-league-munich-2026": {
    "winnersStatus": "not published",
@@ -9172,7 +9746,7 @@
    ],
    "endDate": "2026-11-22T11:45:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "startup-speedrun-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9192,17 +9766,113 @@
    ],
    "endDate": "2026-11-22T04:59:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "stemergent-hacks-2026": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "STEMergent Developer Role/Intern",
+     "project": "HeatSense",
+     "projectUrl": "https://devpost.com/software/heatsense-zjxqeh",
+     "team": "Saatvik Vasudevan, Siddartha Kodithyala"
+    },
+    {
+     "place": "STEMergent Developer Role/Intern",
+     "project": "Echo Check+",
+     "projectUrl": "https://devpost.com/software/stemurgent-placeholder",
+     "team": "William Lu"
+    },
+    {
+     "place": "CodeCrafters VIP Membership",
+     "project": "Echo Check+",
+     "projectUrl": "https://devpost.com/software/stemurgent-placeholder",
+     "team": "William Lu"
+    },
+    {
+     "place": "STEMergent Developer Role/Intern",
+     "project": "UrbanFlow",
+     "projectUrl": "https://devpost.com/software/urbanflow-3cwold",
+     "team": "Ayansh Paliwal"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "TrialAgent NLP",
+     "projectUrl": "https://devpost.com/software/trialagent-nlp",
+     "team": "Lohithaksh Valliveedu"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "RipeSense",
+     "projectUrl": "https://devpost.com/software/ripesense",
+     "team": "Jillian Manjarrez Guerrero, SUMANGOWDA VALAGEREPURA RAJANNA, VIBHUTI NARAYAN KUSHWAHA, Sujal Dharne"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "Releaf",
+     "projectUrl": "https://devpost.com/software/releaf-lyic2m",
+     "team": "Abd Alrahman Ammar, mahmoud Ahmed, Abdurahman Hussein, Farida mohamed Gazza"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "SidelineSafe",
+     "projectUrl": "https://devpost.com/software/sidelinesafe",
+     "team": "Ayush Gade"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "MyLumi",
+     "projectUrl": "https://devpost.com/software/mylumi",
+     "team": "Jaden W"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "Ghost Touch: feel diagrams you cannot see",
+     "projectUrl": "https://devpost.com/software/ghost-touch-feel-diagrams-you-cannot-see",
+     "team": "Ratnesh Singh"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "Gift or Debt",
+     "projectUrl": "https://devpost.com/software/gift-or-debt",
+     "team": "Adrian Erlikhman, Michael Tarekegn"
+    },
+    {
+     "place": ".XYZ Domain Name Prize",
+     "project": "TrialMap",
+     "projectUrl": "https://devpost.com/software/trialmap-we0k6o",
+     "team": "Sharon Basovich"
+    },
+    {
+     "place": "CodeCrafters VIP Membership",
+     "project": "UNLOCK",
+     "projectUrl": "https://devpost.com/software/unlock-vgslz5",
+     "team": "Maanas Pabbathi, shreyas pabbathi"
+    },
+    {
+     "place": "CodeCrafters VIP Membership",
+     "project": "NadiNet",
+     "projectUrl": "https://devpost.com/software/nadinet",
+     "team": "Waseka Mehrin"
+    },
+    {
+     "place": "Innovation Intern",
+     "project": "GiveLocal South Bay",
+     "projectUrl": "https://devpost.com/software/givelocal-south-bay",
+     "team": "Ethan Jones"
+    },
+    {
+     "place": "Innovation Intern",
+     "project": "BikerMap",
+     "projectUrl": "https://devpost.com/software/bikescape",
+     "team": "Jusman Kolar, Blar Huang"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://stemergent-hacks.devpost.com/project-gallery",
    "endDate": "2026-11-16T03:30:00.000Z",
-   "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "stupid-ideas-hackathon-ottawa-f26-2026": {
    "winnersStatus": "not published",
@@ -9212,7 +9882,7 @@
    ],
    "endDate": "2026-11-15T23:15:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "sudo-hacktober-2026": {
    "winnersStatus": "not published",
@@ -9222,7 +9892,7 @@
    ],
    "endDate": "2026-10-11T03:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "summerdevs-2026": {
    "winnersStatus": "not published",
@@ -9252,7 +9922,7 @@
    ],
    "endDate": "2026-11-01T18:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "sustain-a-thon-2-0-2026": {
    "winnersStatus": "not published",
@@ -9262,7 +9932,7 @@
    ],
    "endDate": "2026-10-28T11:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "svyca-youth-for-earth-y4e-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9272,7 +9942,7 @@
    ],
    "endDate": "2026-10-23T21:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "sydney-mobile-ai-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9282,7 +9952,7 @@
    ],
    "endDate": "2026-10-25T03:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "syncs-hack-2026": {
    "winnersStatus": "published",
@@ -9532,7 +10202,7 @@
    ],
    "endDate": "2026-10-24T21:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "techx-rwanda-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9617,14 +10287,92 @@
    "checkedAt": "2026-10-27T07:26:18.960Z"
   },
   "the-atomiq-hackathon-qiskit-fall-fest-2026-at-iem": {
-   "winnersStatus": "not published",
-   "winners": [],
-   "checked": [
-    "devpost"
+   "winnersStatus": "published",
+   "winners": [
+    {
+     "place": "1st Place — Atomiq Champion!",
+     "project": "CertiQ-Chirp: Certified Quantum Campaign Intelligence",
+     "projectUrl": "https://devpost.com/software/certiq-chirp-certified-quantum-campaign-intelligence",
+     "team": "Bhuwan B, padmanaban G"
+    },
+    {
+     "place": "2nd Place — Atomiq Supercharger!",
+     "project": "Hybrid Quantum-Classical Term Deposit Campaign Pipeline",
+     "projectUrl": "https://devpost.com/software/hybrid-quantum-classical-term-deposit-campaign-pipeline",
+     "team": "pradyot sahoo"
+    },
+    {
+     "place": "3rd Place — Atomiq Entangler!",
+     "project": "CryBabys",
+     "projectUrl": "https://devpost.com/software/crybabys",
+     "team": "Meet Bhavsar, Ram Singh"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "QYield",
+     "projectUrl": "https://devpost.com/software/qyield",
+     "team": "Nafees Khan"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "OptiQ: Hybrid Campaign Optimizer",
+     "projectUrl": "https://devpost.com/software/optiq-hybrid-campaign-optimizer",
+     "team": "arhamekbal2007-jpg Ekbal, Md. Auzair Qureshi"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "Atomiq Quantum Campaign Optimizer",
+     "projectUrl": "https://devpost.com/software/atomiq-quantum-campaign-optimizer",
+     "team": "Saisanthosh Thirumalai kumar, DERIN GODSON, Shylan Kamesh S"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "DepositIQ",
+     "projectUrl": "https://devpost.com/software/depositiq",
+     "team": "Ayush_ Paul_61, Priyansh Bhavsar"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "Six customers, one campaign",
+     "projectUrl": "https://devpost.com/software/six-customers-one-campaign",
+     "team": "YASASWI PARUCHURI"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "Qampaign: Quantum-Classical Bank Campaign Pipeline",
+     "projectUrl": "https://devpost.com/software/qampaign-quantum-classical-bank-campaign-pipeline",
+     "team": "Souvik Basu Roy"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "BaharSoftBD Term Deposit Campaign",
+     "projectUrl": "https://devpost.com/software/solardesk-quantum-energy-planner",
+     "team": "MD BAHAUDDIN Uddin, MD ZAKIR HOSSAIN"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "Atomiq — Hybrid Quantum-Classical Term Deposit Campaign",
+     "projectUrl": "https://devpost.com/software/atomiq-hybrid-quantum-classical-term-deposit-campaign",
+     "team": "Umar Shareef"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "Vortex",
+     "projectUrl": "https://devpost.com/software/vortex-9r7e86",
+     "team": "Susnata Maiti, Moupiya Manna"
+    },
+    {
+     "place": "Top 10 Global Finalists",
+     "project": "Six Customers, One Coin Flip: Hybrid Quantum Campaign",
+     "projectUrl": "https://devpost.com/software/six-customers-one-coin-flip-hybrid-quantum-campaign",
+     "team": "Adviye Selin Kaşeler, Hibiki MATSUYAMA, Sorasich Lertwerasirikul"
+    }
    ],
+   "source": "devpost",
+   "sourceUrl": "https://atomiq-hackathon-qff-26-iem.devpost.com/project-gallery",
    "endDate": "2026-11-11T17:00:00.000Z",
-   "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "firstFoundAt": "2026-12-07T15:30:50.032Z",
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "the-big-hack-2-0-2026": {
    "winnersStatus": "not published",
@@ -9634,7 +10382,7 @@
    ],
    "endDate": "2026-11-20T19:15:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "the-devin-mixer-london-2026": {
    "winnersStatus": "not published",
@@ -9674,7 +10422,7 @@
    ],
    "endDate": "2026-11-16T04:45:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "the-tiger-games-26-2026": {
    "winnersStatus": "not published",
@@ -9694,7 +10442,7 @@
    ],
    "endDate": "2026-10-26T03:45:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "tokyo-agent-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9704,7 +10452,7 @@
    ],
    "endDate": "2026-10-17T07:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "trick-or-build-mel-prompt-anything-ai-builders-2026": {
    "winnersStatus": "not published",
@@ -9714,7 +10462,7 @@
    ],
    "endDate": "2026-10-29T21:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "trmi-x-lovhack-multiplayer-everything-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9724,7 +10472,7 @@
    ],
    "endDate": "2026-11-01T20:00:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "trust-in-the-hiring-funnel-hackathon-2026": {
    "winnersStatus": "not published",
@@ -9826,7 +10574,7 @@
    ],
    "endDate": "2026-10-25T02:15:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "ugreen-hackathon-2026-on-ai-nas": {
    "winnersStatus": "not published",
@@ -9836,7 +10584,7 @@
    ],
    "endDate": "2026-11-16T07:45:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "univabio-40-000-in-prizes-2026": {
    "winnersStatus": "published",
@@ -10502,7 +11250,7 @@
    ],
    "endDate": "2026-10-24T16:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "uxperience-waves-of-becoming-2026": {
    "winnersStatus": "published",
@@ -10592,7 +11340,7 @@
    ],
    "endDate": "2026-10-11T01:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "webcraft24-2026": {
    "winnersStatus": "not published",
@@ -10612,7 +11360,7 @@
    ],
    "endDate": "2026-10-15T18:29:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "women-s-hack-night-2026": {
    "winnersStatus": "not published",
@@ -10720,7 +11468,7 @@
    ],
    "endDate": "2026-10-24T21:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "zoftware-hackathon-2026": {
    "winnersStatus": "not published",
@@ -10730,7 +11478,7 @@
    ],
    "endDate": "2026-10-31T15:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-11-30T15:35:13.380Z"
+   "checkedAt": "2026-12-07T15:30:50.032Z"
   },
   "zoftware-hireathon-2026": {
    "winnersStatus": "not published",
