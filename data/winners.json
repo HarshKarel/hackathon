@@ -1,6 +1,6 @@
 {
  "schema": "hackathon.so winners v1 (see docs/RECORD_FORMAT.md)",
- "updatedAt": "2026-12-14T20:59:34.992Z",
+ "updatedAt": "2026-12-21T11:54:42.326Z",
  "count": 422,
  "events": {
   "2026-2027-fall-ese-senior-design": {
@@ -253,7 +253,7 @@
    ],
    "endDate": "2026-11-08T13:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "ai-4-infra-challenge-advanced-track-2026": {
    "winnersStatus": "not published",
@@ -1951,7 +1951,7 @@
    ],
    "endDate": "2026-10-24T07:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "codebox-hacks-2026": {
    "winnersStatus": "not published",
@@ -2071,7 +2071,7 @@
    ],
    "endDate": "2026-10-25T08:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "cognition-gamejam-26-2026": {
    "winnersStatus": "not published",
@@ -2563,7 +2563,7 @@
    ],
    "endDate": "2026-11-28T18:30:00.000Z",
    "firstCheckedAt": "2026-11-30T15:35:13.380Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "dfa-design-sprint-2026": {
    "winnersStatus": "not published",
@@ -3759,7 +3759,7 @@
    ],
    "endDate": "2026-11-21T12:15:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "general-learning-hacks-2026": {
    "winnersStatus": "not published",
@@ -5562,7 +5562,7 @@
    ],
    "endDate": "2026-10-27T05:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "hackmty-2026": {
    "winnersStatus": "not published",
@@ -5582,7 +5582,7 @@
    ],
    "endDate": "2026-11-15T07:30:00.000Z",
    "firstCheckedAt": "2026-11-16T12:49:58.654Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "hacknex-season-2-2026": {
    "winnersStatus": "not published",
@@ -5628,7 +5628,7 @@
    ],
    "endDate": "2026-11-01T06:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "hackohi-o-2026": {
    "winnersStatus": "not published",
@@ -6188,7 +6188,7 @@
    ],
    "endDate": "2026-12-13T05:00:00.000Z",
    "firstCheckedAt": "2026-12-14T20:59:34.992Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "health-hackathon-3-0-2026": {
    "winnersStatus": "not published",
@@ -6590,7 +6590,7 @@
    ],
    "endDate": "2026-10-24T11:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "innovatela-x-dual-use-hackathon-2026": {
    "winnersStatus": "not published",
@@ -6676,7 +6676,7 @@
    ],
    "endDate": "2026-10-24T18:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "jagriti-hacks-2026": {
    "winnersStatus": "not published",
@@ -6904,7 +6904,7 @@
    ],
    "endDate": "2026-11-02T17:00:00.000Z",
    "firstCheckedAt": "2026-11-09T12:56:49.734Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "learn-ar-with-specs-2026": {
    "winnersStatus": "not published",
@@ -8720,7 +8720,7 @@
    ],
    "endDate": "2026-10-23T18:29:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "norcal-hacks-27-2026": {
    "winnersStatus": "published",
@@ -9418,7 +9418,7 @@
    ],
    "endDate": "2026-10-24T14:00:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "recruit-holdings-hackathon-innovation-cup-2026": {
    "winnersStatus": "not published",
@@ -10054,7 +10054,7 @@
    ],
    "endDate": "2026-10-24T04:30:00.000Z",
    "firstCheckedAt": "2026-10-27T07:26:18.960Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "start-hack-league-munich-2026": {
    "winnersStatus": "not published",
@@ -10240,7 +10240,7 @@
    ],
    "endDate": "2026-11-01T18:30:00.000Z",
    "firstCheckedAt": "2026-11-02T12:31:03.112Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "sustain-a-thon-2-0-2026": {
    "winnersStatus": "not published",
@@ -10700,7 +10700,7 @@
    ],
    "endDate": "2026-11-20T19:15:00.000Z",
    "firstCheckedAt": "2026-11-23T14:46:21.832Z",
-   "checkedAt": "2026-12-14T20:59:34.992Z"
+   "checkedAt": "2026-12-21T11:54:42.326Z"
   },
   "the-devin-mixer-london-2026": {
    "winnersStatus": "not published",
